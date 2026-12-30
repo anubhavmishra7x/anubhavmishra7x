@@ -12,8 +12,8 @@ I enjoy learning new analytical tools, working with datasets and communicating i
  Projects
  ---
 
-- [Insurance Analytics Dashboard](https://github.com/anubhavmishra7x/Insurance-Analytics-Dashboard)** – Analysed 5,000 records, developed 21 KPIs and explored insurance business trends.
-- [CRM Sales & Customer Analytics](https://github.com/anubhavmishra7x/CRM-Sales-Customer-Analytics)** – Analysed 10,000 leads, sales opportunities and lead conversion performance.
+- [Insurance Analytics Dashboard](https://github.com/anubhavmishra7x/Insurance-Analytics-Dashboard)– Analysed 5,000 records, developed 21 KPIs and explored insurance business trends.
+- [CRM Sales & Customer Analytics](https://github.com/anubhavmishra7x/CRM-Sales-Customer-Analytics)– Analysed 10,000 leads, sales opportunities and lead conversion performance.
 
 Technical Skills
 ---
@@ -21,7 +21,7 @@ Technical Skills
 - Languages & Querying: SQL
 - Tools: Microsoft Excel, Power BI, Tableau
 - Analytics:Data Analysis, KPI Reporting, Customer Segmentation, Dashboard Development, Business Insights
-
+Outside desk i like shooting(guns), lifting weights and basketball.
 
 Contact
 ---
@@ -31,7 +31,6 @@ Contact
 
 ---
 
-⭐ Thank you for visiting my profile!
 <!--
 **anubhavmishra7x/anubhavmishra7x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
