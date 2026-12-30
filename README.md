@@ -8,6 +8,7 @@ I'm interested in exploring data, identifying patterns, understanding business p
 I've worked on projects involving SQL, Microsoft Excel, Power BI and Tableau, focusing on business intelligence, customer segmentation, sales performance and interactive dashboard development.
 
 I enjoy learning new analytical tools, working with datasets and communicating insights through data visualization.
+Outside desk i like shooting(guns), lifting weights and basketball.
 
  Projects
  ---
@@ -21,7 +22,6 @@ Technical Skills
 - Languages & Querying: SQL
 - Tools: Microsoft Excel, Power BI, Tableau
 - Analytics:Data Analysis, KPI Reporting, Customer Segmentation, Dashboard Development, Business Insights
-Outside desk i like shooting(guns), lifting weights and basketball.
 
 Contact
 ---
